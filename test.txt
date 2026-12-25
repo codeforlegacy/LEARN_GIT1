@@ -1,2 +1,3 @@
 this is the first line
 removed faulty line
+this is third line
